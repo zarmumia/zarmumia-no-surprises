@@ -1,6 +1,6 @@
 # No Surprises by Zarmumia
 
-Know what needs you every morning, before it becomes a surprise. Your bank, sheets and mail, plus your CRM if you have one, on one private page. Money first. Read-only.
+For business owners: every morning, one private page shows what needs you before it becomes a surprise: a cash gap ahead, an unpaid invoice, a deadline, a stuck deal. Built from your bank, sheets and mail. Never sends or changes anything.
 
 A private daily dashboard for small business owners, built as a Claude plugin.
 
