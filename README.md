@@ -1,5 +1,6 @@
 # No Surprises by Zarmumia
 
+Know what needs you every morning, before it becomes a surprise. Your bank, sheets and mail, plus your CRM if you have one, on one private page. Money first. Read-only.
 
 A private daily dashboard for small business owners, built as a Claude plugin.
 
