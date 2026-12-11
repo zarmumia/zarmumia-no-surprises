@@ -6,6 +6,8 @@
     "name": "Zarmumia",
     "email": "info@zarmumia.co.il"
   },
+  "homepage": "https://zarmumia.co.il/en/",
+  "repository": "https://github.com/zarmumia/zarmumia-no-surprises",
   "keywords": [
     "dashboard",
     "cash flow",
@@ -14,5 +16,9 @@
   ],
   "license": "SEE LICENSE IN LICENSE",
   "displayName": "No Surprises by Zarmumia",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/zarmumia/zarmumia-no-surprises/blob/main/plugin/README.md",
+  "supportUrl": "https://zarmumia.co.il/en/",
+  "privacyPolicyUrl": "https://github.com/zarmumia/zarmumia-no-surprises/blob/main/plugin/README.md#privacy",
+  "termsOfServiceUrl": "https://github.com/zarmumia/zarmumia-no-surprises/blob/main/plugin/LICENSE"
 }
