@@ -1,6 +1,6 @@
 ---
 name: no-surprises
-description: Main entry point of No Surprises. Use when the owner says "no surprises", "set up my dashboard", "what needs me today", "how is my business doing", "show me my numbers", "my cash flow", "refresh my dashboard", or opens the plugin without a specific request. Checks what is already set up and takes the owner to the next step: interview, connecting sources, building the page, or the daily refresh.
+description: "Main entry point of No Surprises. Use when the owner says 'no surprises', 'set up my dashboard', 'what needs me today', 'how is my business doing', 'show me my numbers', 'my cash flow', 'refresh my dashboard', or opens the plugin without a specific request. Checks what is already set up and takes the owner to the next step: interview, connecting sources, building the page, or the daily refresh."
 ---
 
 # No Surprises

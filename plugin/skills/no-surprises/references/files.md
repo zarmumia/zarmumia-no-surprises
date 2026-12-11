@@ -1,6 +1,6 @@
 # The owner's folder: `no-surprises/`
 
-Skills write these files. The engine (see the build-dashboard skill) reads them and writes `dashboard.html` and `summary.md`. The engine never touches the network.
+Skills write these files. The build-dashboard skill reads them, computes the numbers by its written rules, and writes `dashboard.html` and `summary.md`. Nothing here is sent anywhere.
 
 Every data file is a JSON list. A file that does not exist means "not connected yet" and the page says so. An empty list means "connected, nothing there". Write dates as `YYYY-MM-DD`. Amounts are numbers, not strings (`-1234.5`, not `"₪1,234.50-"`). Records that do not match are skipped and listed on the page under data quality, so check before writing.
 
@@ -43,7 +43,7 @@ Never write full account numbers, ID numbers, card numbers or passwords into any
 
 ## Rules for writing
 
-- **Replace, don't append blindly.** When a source is fetched again, replace that source's records (match by `source` / `id`) so nothing is counted twice. The engine also removes transactions with the same date, amount and counterparty, so the same charge from the bank statement and the card statement counts once.
+- **Replace, don't append blindly.** When a source is fetched again, replace that source's records (match by `source` / `id`) so nothing is counted twice. The calculation also removes transactions with the same date, amount and counterparty, so the same charge from the bank statement and the card statement counts once.
 - **`lastUpdated` is the date of the data, not of the fetch.** A statement that ends on 30/11 is `lastUpdated: "2026-11-30"` even if read today. The exception is sources that are a stream of events, where quiet days are normal: mail, calendar, reviews, the employees' form and WhatsApp. For those, `lastUpdated` is the date they were last checked.
 - **Merge, don't wipe.** Records are merged by `id`. A new bank or card statement replaces only the transactions of the same `accountLabel` inside the dates that statement covers; older history stays, because repeating charges are found from it.
 - **`source` keeps its meaning.** In `deals.json` it is the lead source; in other files it names where the record came from. Records the owner gives in the conversation get `updatedBy: "owner"`; new invoices or deadlines from the owner get `source: "owner"`, with an `owner` row in `sources.json` dated the day of the conversation.

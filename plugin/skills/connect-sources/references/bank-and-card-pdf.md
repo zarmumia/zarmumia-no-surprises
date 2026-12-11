@@ -16,7 +16,7 @@ Ask the owner to download from the bank or card website or app the statement for
 ## Writing
 
 - `transactions.json`: one record per row: `{id, date, amount, currency, source: "bank"|"card"|"clearing", counterparty, description, accountLabel}`. `counterparty` is the clean name ("Wix", "Rent", "Cohen Ltd"), `description` the statement text. Keep each row's own description: two real payments with the same date, amount and payee (two salaries) count as two only when their descriptions differ. `accountLabel` uses the owner's label and the last 4 digits at most ("Leumi 1234", "Visa 4417").
-- The card's monthly total also appears in the bank statement as one line ("ישראכרט", "ויזה כאל", "מקס", "אמריקן אקספרס"). Write it with `cardTotal: true` and `cardLabel` = that card's `accountLabel` ("Isracard 1111"). When the card's own lines for the period the total pays for (the 35 days before it) are also in `transactions.json`, the engine leaves the total out, so money out is not counted twice. Periods without card detail keep the total.
+- The card's monthly total also appears in the bank statement as one line ("ישראכרט", "ויזה כאל", "מקס", "אמריקן אקספרס"). Write it with `cardTotal: true` and `cardLabel` = that card's `accountLabel` ("Isracard 1111"). When the card's own lines for the period the total pays for (the 35 days before it) are also in `transactions.json`, the calculation leaves the total out, so money out is not counted twice. Periods without card detail keep the total.
 - `balances.json`: the closing balance printed on the latest bank statement, with its date as `asOf`.
 - `sources.json`: `{source: "bank", lastUpdated: <last date the statement covers>, status: "ok"}`; the same for `card`.
 
