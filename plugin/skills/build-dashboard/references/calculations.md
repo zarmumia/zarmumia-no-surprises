@@ -1,8 +1,8 @@
 # The calculations
 
-Every number on the page comes from these rules, applied to the files in the owner's `no-surprises` folder (their shapes are in the no-surprises skill, `references/files.md`). The rules are exact. Do not round, guess or "improve" them.
+Every number on the page comes from these rules, applied to the files in the owner's `no-surprises` folder (their shapes are in the no-surprises step, the files reference). The rules are exact. Do not round, guess or "improve" them.
 
-**How to compute:** write a short program in the code tool you have (the one that runs code in this conversation or on the owner's computer) that reads the folder's files and applies these rules. Never compute the numbers in your head or by reading the files and adding them up in the conversation. Before you show anything, run the same program on the worked example (`worked-example.md`) and compare every result with the results written there. Fix the program until they all match. Then run it on the owner's folder, and run the checks in `checks.md`. The program is a working tool for this run only: it stays in the conversation, never in the `no-surprises` folder, and nothing is installed.
+**How to compute:** write a short program in the code tool you have (the one that runs code in this conversation or on the owner's computer) that reads the folder's files and applies these rules. Never compute the numbers in your head or by reading the files and adding them up in the conversation. Before you show anything, run the same program on the worked example (the worked-example reference) and compare every result with the results written there. Fix the program until they all match. Then run it on the owner's folder, and run the checks in the checks reference. The program is a working tool for this run only: it stays in the conversation, never in the `no-surprises` folder, and nothing is added to the computer.
 
 If no code tool is available, say so to the owner in one plain line, and do not build the page from mental arithmetic.
 
@@ -20,7 +20,7 @@ If no code tool is available, say so to the owner in one plain line, and do not 
 
 ## 2. Which records count
 
-A record counts only if its required fields are there and valid. A record that fails is skipped and reported (see `checks.md`), never guessed. A file that cannot be read at all, or is not a list, is reported as unreadable. Dates must be real calendar dates written as year-month-day.
+A record counts only if its required fields are there and valid. A record that fails is skipped and reported (see the checks reference), never guessed. A file that cannot be read at all, or is not a list, is reported as unreadable. Dates must be real calendar dates written as year-month-day.
 
 Required fields, by file:
 - balances: account label, balance (a number), as-of date.
@@ -107,7 +107,7 @@ For each signed deal:
 
 ## 10. Deals
 
-Stages, their labels, stuck limits (days) and probabilities come from `json` in config.json.
+Stages, their labels, stuck limits (days) and probabilities come from the config file.
 - **Funnel:** how many deals are in each configured stage. Deals in a stage that is not configured are counted and reported in data quality.
 - **Stuck:** a deal whose days in its stage (today minus the date it entered the stage) are more than that stage's limit. Order: most days over the limit first.
 - **Expected income** = the sum over deals of expected fee × the stage's probability (0 when the stage has none), **leaving out deals already paid** (section 9). Round to a whole number. The page shows how each deal adds up.
@@ -122,13 +122,13 @@ Deadlines not marked done, from 30 days ago up to 30 days ahead, soonest first. 
 ## 12. Inquiries, team, stock, reviews
 
 - **Inquiries waiting:** no answer yet, and whole hours since received are 24 or more (setting `inquiryHours` under `thresholds`). Longest waiting first. More than 72 hours is urgent.
-- **Team, the report week:** the newest week that has a report and is no later than this week and no earlier than the week of 14 days ago; if none, this week. From that week's reports: what is stuck, what needs the owner, and which employees in `employees` in config.json sent no report.
+- **Team, the report week:** the newest week that has a report and is no later than this week and no earlier than the week of 14 days ago; if none, this week. From that week's reports: what is stuck, what needs the owner, and which employees in `employees` in the config file sent no report.
 - **Stock running out:** on hand below the reorder point, or, with no reorder point, below a week of sales (sold in 28 days divided by 4). **Not selling:** not running out, on hand above zero, nothing sold in 28 days.
 - **Reviews:** waiting for a reply = not replied, newest first. Average = the ratings of the last 90 days, one decimal.
 
 ## 13. Sources and how old they are
 
-For each source in `sources.json`: age = today minus its last update. Limits in days: bank, card, clearing and transactions 10; sheet, Google Sheets and Excel 14; anything else 7 (the owner can change them with `staleDays`). Older than the limit: **old**. No date: **no data**. A source marked error stays an error. Skipped records and unreadable files are added as error sources, with a note.
+For each source in the sources file: age = today minus its last update. Limits in days: bank, card, clearing and transactions 10; sheet, Google Sheets and Excel 14; anything else 7 (the owner can change them with `staleDays`). Older than the limit: **old**. No date: **no data**. A source marked error stays an error. Skipped records and unreadable files are added as error sources, with a note.
 
 **Area dates.** Each area's as-of date is the oldest of the sources that feed it, and it is marked old when that source is old:
 - invoices and bills: accounting, sheet, Google Sheets, Excel, invoices, mail;
@@ -141,7 +141,7 @@ For each source in `sources.json`: age = today minus its last update. Limits in 
 
 ## 14. What needs the owner (the items)
 
-Settings, with their defaults: weeks-of-cash warning 4, inquiry hours 24, late invoice 30 days, deadline window 14 days, payments window 7 days, new repeating charge 60 days. Each item has a topic, an urgency (urgent or soon), a title, a detail, a next step and an as-of date. Wording for both languages is in `page.md`.
+Settings, with their defaults: weeks-of-cash warning 4, inquiry hours 24, late invoice 30 days, deadline window 14 days, payments window 7 days, new repeating charge 60 days. Each item has a topic, an urgency (urgent or soon), a title, a detail, a next step and an as-of date. Wording for both languages is in the page reference.
 
 **Money** (only one of the first three):
 - Cash below zero: **already below zero** (urgent).

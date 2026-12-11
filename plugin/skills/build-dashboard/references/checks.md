@@ -4,7 +4,7 @@ Run all of these with the same program that computed the numbers, every time, be
 
 ## 1. The worked example matches
 
-The program gives exactly the results in `worked-example.md`: the forecast table, weeks of cash, the totals, the matches, the items and their order, and the top 3. One difference means the program is wrong.
+The program gives exactly the results in the worked-example reference: the forecast table, weeks of cash, the totals, the matches, the items and their order, and the top 3. One difference means the program is wrong.
 
 ## 2. The sums add up
 

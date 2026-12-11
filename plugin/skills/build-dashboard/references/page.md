@@ -1,14 +1,14 @@
 # The page and the summary
 
-The page is one self-contained file, `no-surprises/dashboard.html`, that you write each time from the computed numbers (`calculations.md`). Keep the same structure, order, wording and look every time, so the owner always finds things in the same place. Everything on it comes from the program's results; never type a number by hand.
+The page is one self-contained file, the page file in the no-surprises folder, that you write each time from the computed numbers (the calculations reference). Keep the same structure, order, wording and look every time, so the owner always finds things in the same place. Everything on it comes from the program's results; never type a number by hand.
 
 ## Language and direction
 
-- The language is `language` in config.json (Hebrew or English). Hebrew pages run right to left; English pages left to right.
+- The language is `language` in the config file (Hebrew or English). Hebrew pages run right to left; English pages left to right.
 - Hebrew next steps use the infinitive ("לשלוח תזכורת", "לענות היום"), so they read well for any owner.
 - Amounts: whole units with thousands separators and the currency sign (38,500 ₪). In Hebrew, every amount, everywhere on the page (figures, tables, chart labels, items, notes), is written as the minus sign if any, the number, a space and the currency sign, and the whole amount is wrapped as one left-to-right isolated piece (an element with left-to-right direction and isolation, or the Unicode left-to-right isolate marks around it). So it always reads −1,200 ₪, never ₪ 1,200− or ₪ −1,200. The same for percentages and week ranges.
-- Dates: in Hebrew day/month/year with two digits (08/02/2027); in English "8 Feb 2027".
-- Use the owner's names for stages and sources from `json` in config.json (`label`, `sourceLabels`). Without one, a source is called: bank בנק / Bank; card כרטיס אשראי / Credit card; clearing סליקה / Card clearing; transactions תנועות / Transactions; balances יתרה בבנק / Bank balance; invoices חשבוניות / Invoices; deals עסקאות / Deals; inquiries פניות / Inquiries; deadlines מועדים / Deadlines; employees דיווחי עובדים / Employees' reports; inventory מלאי / Inventory; reviews ביקורות / Reviews; sheet גיליון / Sheet; Google Sheets גיליון גוגל / Google Sheet; Excel אקסל / Excel; gmail מייל / Mail; calendar יומן / Calendar; crm CRM; store חנות / Store; accounting הנהלת חשבונות / Accounting; whatsapp וואטסאפ / WhatsApp; config הגדרות / Settings.
+- Dates: in Hebrew the day, month and year, two digits each, with slashes between them (08/02/2027); in English "8 Feb 2027".
+- Use the owner's names for stages and sources from the config file (`label`, `sourceLabels`). Without one, a source is called: bank בנק / Bank; card כרטיס אשראי / Credit card; clearing סליקה / Card clearing; transactions תנועות / Transactions; balances יתרה בבנק / Bank balance; invoices חשבוניות / Invoices; deals עסקאות / Deals; inquiries פניות / Inquiries; deadlines מועדים / Deadlines; employees דיווחי עובדים / Employees' reports; inventory מלאי / Inventory; reviews ביקורות / Reviews; sheet גיליון / Sheet; Google Sheets גיליון גוגל / Google Sheet; Excel אקסל / Excel; gmail מייל / Mail; calendar יומן / Calendar; crm CRM; store חנות / Store; accounting הנהלת חשבונות / Accounting; whatsapp וואטסאפ / WhatsApp; config הגדרות / Settings.
 - A report week is shown as its dates, Monday to Sunday: in Hebrew "4/1–10/1"; in English "4–10 Jan" (or "29 Dec – 4 Jan").
 
 ## Order, top to bottom
@@ -24,7 +24,7 @@ The page is one self-contained file, `no-surprises/dashboard.html`, that you wri
 - Second column, staying in view while scrolling on a wide screen: **the bank balance for the next 13 weeks** ("היתרה בבנק, 13 השבועות הבאים"), with the cash as-of chip.
   - A bar per week, from a zero line: up for a positive closing balance, down for a negative one (brick). Label the first week, the last week and the lowest week with their amounts. Short week dates under the bars. Each bar shows its week and amount on hover.
   - Under the chart, the finding: "הנקודה הנמוכה: −7,750 ₪, בשבוע של 01/03/2027" (brick when below zero), or "לא יורדת מתחת ל-…".
-  - Then every note on what the forecast leaves out (section 6 of `calculations.md`), each on its own line.
+  - Then every note on what the forecast leaves out (section 6 of the calculations reference), each on its own line.
   - Then a closed section "13 השבועות במספרים" with the table: week of, in, out, balance (negative balances in brick).
 
 **3. Everything else** (full width): "עוד N דברים" / "N more things", the remaining items grouped by area in the fixed order, each group with its name and a count (a brick count when the group has something urgent). Then the all clear lines, each with a check mark. When there are no items, the title is "מה בסדר" / "What is in order".
@@ -51,7 +51,7 @@ The page is one self-contained file, `no-surprises/dashboard.html`, that you wri
 - **Colors (dark, following the device setting):** background #0D1716, panels #14211F, text #E6EFED, muted #9FB3AF, lines #24332F, teal #5FC4BB, tint #17302D, brick #FF8A80 on #3A1A17, amber #F2B45C on #33260F. The band stays teal.
 - Panels with rounded corners and a thin line; generous spacing; nothing decorative.
 - **Phone:** one column, tables scroll sideways inside their panel, the page itself never scrolls sideways. Buttons at least 44 pixels high.
-- **PDF:** the button opens the browser's print dialog ("Save as PDF"). In print, every closed section is opened, the button is hidden, colors are kept, and panels are not split across pages.
+- **PDF:** a Save as PDF button. In the saved PDF, every closed section is opened, the button is hidden, colors are kept, and panels are not split across pages.
 - The page is marked so it never appears in search results, and it has the title "סטודיו לדוגמה · לוח העסק" (business name, then "לוח העסק" / "No Surprises").
 
 ## The wording of the items
@@ -86,7 +86,7 @@ Hebrew counts: 1 day "יום אחד", 2 days "יומיים", otherwise "N ימי
 
 **All clear lines:** הכסף נשאר מעל אפס ב-13 השבועות הקרובים (Cash stays above zero for the next 13 weeks); כל עסקה חתומה שהיה צריך לשלם עליה, שולמה; אין חשבונית באיחור גדול; אין תשלומים ב-7 הימים הקרובים; אין מועדים ב-14 הימים הקרובים; אין פנייה שמחכה לתשובה; אין עסקה תקועה; כל העובדים דיווחו, ואף אחד לא מחכה לך; שום פריט לא עומד להיגמר; אין ביקורות שמחכות לתגובה; כל המידע עדכני.
 
-## The morning summary (`no-surprises/summary.md`)
+## The morning summary (the summary file in the no-surprises folder)
 
 Plain text, at most 12 lines, in the page's language:
 1. "בוקר טוב. העסק שלך ב-<today>:" / "Good morning. Your business on <today>:"
@@ -98,4 +98,4 @@ Plain text, at most 12 lines, in the page's language:
 7. One line on the sources: "לא עדכני: …." for old or missing ones, "לא הצלחנו לקרוא: …." for unreadable files, and each skipped-records source as "<name>: <note>." (for example "תנועות: רשומה אחת לא נקראה ודולגה.").
 8. When the page is saved as a private page, where to open it, on the last line: "הדף: …".
 
-The worked example's summary is in `worked-example.md`.
+The worked example's summary is in the worked-example reference.

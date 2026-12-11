@@ -1,18 +1,18 @@
 # The worked example
 
-A small sample business, with every result the rules in `calculations.md` must give. Before computing the owner's numbers, run your program on this example and compare every result below. If one differs, the program is wrong: fix it and run again. Only when everything matches, go on to the owner's folder.
+A small sample business, with every result the rules in the calculations reference must give. Before computing the owner's numbers, run your program on this example and compare every result below. If one differs, the program is wrong: fix it and run again. Only when everything matches, go on to the owner's folder.
 
 **Today:** 2026-12-11. Language Hebrew, currency ILS. Amounts are in shekels.
 
 ## The example's files
 
-**config.json**
+**the config file**
 - Stages, in order: new (label פנייה חדשה, stuck after 2 days, no probability); quote (הצעת מחיר, 7 days, probability 0.3); signed (נחתם, no limit, 0.9); in_work (בעבודה, 30 days, 0.95); done (הסתיים, no limit, none).
 - Employees: דנה, אבי. Settings: weeks-of-cash warning 4, inquiry hours 24, late invoice 30 days, deadline window 14 days. Everything else default.
 
-**balances.json:** one account, עו"ש 2345, balance 38,500, as of 2026-12-10.
+**the balances file:** one account, עו"ש 2345, balance 38,500, as of 2026-12-10.
 
-**transactions.json** (all in ILS unless said otherwise)
+**the transactions file** (all in ILS unless said otherwise)
 
 | id | date | amount | source | payee | description | account |
 |---|---|---|---|---|---|---|
@@ -32,7 +32,7 @@ A small sample business, with every result the rules in `calculations.md` must g
 | c5 | 2026-12-15 | −180 | card | Canva | (a future line) | |
 | bad1 | written as 15/12/2026, not a valid date; no currency | −1 | bank | broken | | |
 
-**invoices.json**
+**the invoices file**
 
 | id | direction | party | amount | issued | due | paid | source |
 |---|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ A small sample business, with every result the rules in `calculations.md` must g
 | p1 | the business pays | רואת החשבון | 1,400 | 2026-12-01 | 2026-12-15 | no | sheet |
 | p2 | the business pays | ספק הדפסות | 2,600 | 2026-12-05 | 2027-01-05 | no | sheet |
 
-**deals.json**
+**the deals file**
 
 | id | name | stage | owner | came from | created | first contact | in stage since | signed | expected fee | expected payment |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -52,17 +52,17 @@ A small sample business, with every result the rules in `calculations.md` must g
 | d4 | אור קליניקה | new | אבי | אתר | 2026-12-08 | | 2026-12-08 | | | |
 | d5 | ים תיירות | quote | אבי | המלצה | 2026-12-05 | 2026-12-06 | 2026-12-06 | | | |
 
-**inquiries.json:** q1 from מיכל א., by מייל, received 2026-12-09 at 09:30 UTC, not answered, "מבקשת הצעת מחיר לאתר". q2 from רון ש., by וואטסאפ, received 2026-12-10 at 15:00 UTC, answered at 16:00 UTC.
+**the inquiries file:** q1 from מיכל א., by מייל, received 2026-12-09 at 09:30 UTC, not answered, "מבקשת הצעת מחיר לאתר". q2 from רון ש., by וואטסאפ, received 2026-12-10 at 15:00 UTC, answered at 16:00 UTC.
 
-**deadlines.json:** t1 דיווח מע"מ (tax), 2026-12-15, amount 4,100. t2 ביטוח עסק (insurance), 2027-01-08, renews by itself, amount 3,200. t3 חידוש חוזה שכירות (contract), 2027-03-01, no amount. All from the interview.
+**the deadlines file:** t1 דיווח מע"מ (tax), 2026-12-15, amount 4,100. t2 ביטוח עסק (insurance), 2027-01-08, renews by itself, amount 3,200. t3 חידוש חוזה שכירות (contract), 2027-03-01, no amount. All from the interview.
 
-**employees.json:** one report, דנה, week 2026-W50: closed "סיום עיצוב לכהן"; stuck "מחכה לחומרים משקד"; needs the owner "לאשר הנחה לשקד".
+**the employees file:** one report, דנה, week 2026-W50: closed "סיום עיצוב לכהן"; stuck "מחכה לחומרים משקד"; needs the owner "לאשר הנחה לשקד".
 
-**inventory.json:** נייר A3 מט, 2 on hand, 14 sold in 28 days. מסגרות עץ, 40 on hand, 0 sold. דיו שחור, 12 on hand, 8 sold, reorder point 5.
+**the inventory file:** נייר A3 מט, 2 on hand, 14 sold in 28 days. מסגרות עץ, 40 on hand, 0 sold. דיו שחור, 12 on hand, 8 sold, reorder point 5.
 
-**reviews.json:** Google 5 stars, 2026-12-02, not replied. Google 3 stars, 2026-12-07, not replied. Facebook 5 stars, 2026-11-10, replied.
+**the reviews file:** Google 5 stars, 2026-12-02, not replied. Google 3 stars, 2026-12-07, not replied. Facebook 5 stars, 2026-11-10, replied.
 
-**sources.json:** bank 2026-12-10; card 2026-11-28 (note "דף פירוט נובמבר"); sheet 2026-12-09; gmail 2026-12-11; reviews 2026-12-08; employees 2026-12-10; store 2026-12-09. All marked ok.
+**the sources file:** bank 2026-12-10; card 2026-11-28 (note "דף פירוט נובמבר"); sheet 2026-12-09; gmail 2026-12-11; reviews 2026-12-08; employees 2026-12-10; store 2026-12-09. All marked ok.
 
 "Now" for hours is today at 12:00 UTC.
 

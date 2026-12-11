@@ -12,6 +12,6 @@ The dashboard shows what needs the owner. If the Small Business plugin is instal
 
 Rules:
 - Offer by name, in one line, next to the item it helps with.
-- Run a skill only when the owner asks.
-- Everything that skill drafts is still sent by the owner.
+- Only mention it. The owner decides whether to use it, and asks for it in their own words.
+- Anything it drafts is still sent by the owner.
 - If the plugin is not installed, don't push it: the next step on the page stands on its own.

@@ -1,19 +1,19 @@
 ---
 name: interview
-description: First step of No Surprises. Use when the owner says "set up no surprises", "start the interview", "get to know my business", "change my stages", "add an employee", "update my deadlines", or when the no-surprises skill finds no config yet. Asks the owner, one question at a time, how money comes in and goes out, how a deal moves, who does what, which dates matter and where the data lives, then writes config.json and deadlines.json.
+description: "First step of No Surprises. Use when the owner says 'set up no surprises', 'start the interview', 'get to know my business', 'change my stages', 'add an employee', 'update my deadlines', or when the no-surprises step finds no config yet. Asks the owner, one question at a time, how money comes in and goes out, how a deal moves, who does what, which dates matter and where the data lives, then writes the config file and the deadlines file."
 ---
 
 # The interview
 
-Interview the owner and write `no-surprises/config.json` (and `deadlines.json` from the dates they give). Everything else is built on these answers. Read the main skill's `files.md` reference first.
+Interview the owner and write the config file in the no-surprises folder (and the deadlines file from the dates they give). Everything else is built on these answers. Read the no-surprises step's files reference first.
 
 ## How to run it
 
 - First ask which language they want: Hebrew or English (or another; the page supports Hebrew and English, other languages fall back to English).
 - Say: "About 30 to 45 minutes. One question at a time. Short answers are fine. We can stop and continue later; I save as we go."
 - **One question per message.** Wait for the answer. When an answer is vague, ask one follow-up with an example.
-- Never invent an answer. If the owner doesn't know, write a sensible default, tell them which one, and mark it in `json` in config.json under `"notes"`.
-- Save `json` in config.json after each section, so stopping halfway loses nothing.
+- Never invent an answer. If the owner doesn't know, write a sensible default, tell them which one, and mark it in the config file under `"notes"`.
+- Save the config file after each section, so stopping halfway loses nothing.
 - Never ask for passwords, full account numbers, ID numbers or card numbers. The last 4 digits are enough to tell accounts apart.
 
 ## The questions
@@ -26,9 +26,9 @@ Interview the owner and write `no-surprises/config.json` (and `deadlines.json` f
 - Which bank accounts does the business use? (bank name and the last 4 digits; how do you see them today: app, site, monthly statement?)
 - Which cards? (issuer, last 4 digits)
 - Do you get money through clearing (credit card clearing, PayPal, Stripe, Bit, a store)? Which?
-- Do you use an accounting or invoicing tool? (Green Invoice/Morning, iCount, Rivhit, Hashavshevet, QuickBooks, Xero, other, none)
+- Do you use an accounting or invoicing tool? (Green Invoice (Morning), iCount, Rivhit, Hashavshevet, QuickBooks, Xero, other, none)
 - Is there a sheet where you track invoices, income or expenses? Where?
-- What are the fixed monthly costs you know by heart? (rent, salaries, loans, subscriptions). These help check what the statements show. Write any with a date and amount into `deadlines.json` (kind `other`) only if they are not in the statements; repeating charges in the statements are found automatically.
+- What are the fixed monthly costs you know by heart? (rent, salaries, loans, subscriptions). These help check what the statements show. Write any with a date and amount into the deadlines file (kind `other`) only if they are not in the statements; repeating charges in the statements are found automatically.
 
 **3. How a deal moves** (skip if the business has no deals or cases, for example a shop)
 - From the first inquiry to the money in the bank, what are the steps? Write them as stages, in order. Offer an example that fits the business (inquiry → quote → signed → in work → paid).
@@ -44,7 +44,7 @@ Interview the owner and write `no-surprises/config.json` (and `deadlines.json` f
 - Tax reports and payments: how often (monthly, every two months), which day?
 - Licenses, permits, insurance: what, and when do they renew? Do they renew by themselves?
 - Contracts: lease, suppliers, software. When do they end or renew?
-Write each as a record in `deadlines.json` (`kind`, `due`, `autoRenews`, `amount` if known, `source: "interview"`). For repeating ones, write the next 12 months of dates.
+Write each as a record in the deadlines file (`kind`, `due`, `autoRenews`, `amount` if known, `source: "interview"`). For repeating ones, write the next 12 months of dates.
 
 **6. Inquiries**
 - Where do new customers reach you? (mail, WhatsApp, phone, site form, Instagram)
@@ -61,8 +61,8 @@ Write each as a record in `deadlines.json` (`kind`, `due`, `autoRenews`, `amount
 
 ## After the interview
 
-1. Write `json` in config.json: `language`, `currency`, `businessName`, `stages` (with `stuckDays` and `probability`), `employees`, `thresholds` (only those the owner changed), `sourceLabels` (the owner's names for their bank, card and so on), `morningTime` ("08:00") and `daysOff` (for example ["Saturday"]), `weeklyDay` for the weekly conversation, `sources` (keys of everything they named: `bank`, `card`, `clearing`, `accounting`, `sheet`, `gmail`, `outlook`, `calendar`, `crm`, `store`, `employees`, `reviews`, `whatsapp`), and `"notes"` for defaults you chose.
-2. Write `deadlines.json`.
-3. **No sheet at all?** Offer: "I can create one Google Sheet for the business, with tabs for invoices, deals and the weekly answers. Shall I?" Create it only after a clear yes, and only if a Google Sheets or Drive connector is available. Write its id into `json` in config.json as `sheetId`.
+1. Write the config file: `language`, `currency`, `businessName`, `stages` (with `stuckDays` and `probability`), `employees`, `thresholds` (only those the owner changed), `sourceLabels` (the owner's names for their bank, card and so on), `morningTime` ("08:00") and `daysOff` (for example ["Saturday"]), `weeklyDay` for the weekly conversation, `sources` (keys of everything they named: `bank`, `card`, `clearing`, `accounting`, `sheet`, `gmail`, `outlook`, `calendar`, `crm`, `store`, `employees`, `reviews`, `whatsapp`), and `"notes"` for defaults you chose.
+2. Write the deadlines file.
+3. **No sheet at all?** Offer: "I can create one Google Sheet for the business, with tabs for invoices, deals and the weekly answers. Shall I?" Create it only after a clear yes, and only if a Google Sheets or Drive connector is available. Write its id into the config file as `sheetId`.
 4. Read back a short summary in the owner's language: the stages, the people, the dates, the sources. Ask if anything is wrong.
-5. Say what's next: connecting the sources (connect-sources skill), starting with money.
+5. Say what's next: connecting the sources (the connect-sources step), starting with money.
