@@ -59,13 +59,15 @@ All data lives in one folder, `no-surprises`, in the owner's working folder. It 
 
 ## Privacy
 
-- **Read-only.** The plugin never changes, deletes, pays, moves, sends or approves anything in the owner's bank, card, accounting tool, CRM, store, mail or calendar. Outside the owner's folder it creates only these, and only after a clear yes: a Google Sheet for a business that has none, the employees' weekly form with its answers sheet, the daily scheduled refresh, and the private page.
-- **The owner sends every message.** Reminders, replies and notes are drafts. The plugin never sends, posts or submits.
-- **The page is private.** It is saved as a local file, or published only as a private artifact. It is never shared or made public.
-- **Statements are not kept.** Only the transactions the numbers need are kept. Statement files, screenshots and full account numbers are not copied into the folder. Account labels show the last 4 digits at most.
-- **No passwords.** The plugin never asks for passwords, codes or tokens. Access goes through the connectors the owner connects, or through files the owner provides.
-- **No server.** Zarmumia receives no data. Everything stays in the owner's folder and in their Claude workspace.
-- **One outside request.** When the page opens, it loads the Heebo font from Google Fonts. None of the business data goes with that request. Without a connection, the page uses the system font.
+- **Your data stays with you.** Everything the plugin gathers is kept in your own folder (no-surprises) and in your own Claude account. There is no server.
+- **Zarmumia receives nothing.** No data, no usage numbers, nothing. The engine that computes the numbers runs on your computer and makes no network requests at all.
+- **It reads and drafts. It never sends.** The plugin never changes, deletes, pays, moves, sends or approves anything in your bank, card, accounting tool, CRM, store, mail or calendar. Reminders, replies and notes are drafts, and you send them yourself. Outside your folder it creates only these, and only after a clear yes from you: a Google Sheet for a business that has none, the employees' weekly form with its answers sheet, the daily scheduled refresh, and the private page.
+- **The page is private.** It is saved as a file on your computer, or as a private page in your Claude account. It is never shared or made public.
+- **Statements are not kept.** Only the transactions the numbers need are kept. Statement files, screenshots and full account numbers are not copied. Account labels show the last 4 digits at most.
+- **No passwords.** The plugin never asks for passwords, codes or tokens. Access goes through the connectors you connect, or through files you provide.
+- **Not financial or tax advice.** The page shows numbers and what needs attention. Decisions about money and tax are yours, with your accountant.
+- **Deleting the folder deletes everything.** Delete the no-surprises folder and all the data the plugin kept is gone. Anything created after your yes lives where it was created, and you delete it there: the private page in your Claude account, the scheduled refresh, and the sheet or form in your Google Drive.
+- **One outside request, by the page.** When you open the page, it loads the Heebo font from Google Fonts. None of your business data goes with that request. Without a connection, the page uses the system font.
 
 ## Limits
 
