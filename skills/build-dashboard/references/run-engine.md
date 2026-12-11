@@ -1,6 +1,6 @@
 # Running the engine
 
-The engine is the plugin's own program for the numbers. It needs the free JavaScript runtime, version 20 or later, and nothing else. It only reads the owner's no-surprises folder, and writes two files into it: the page (dashboard.html) and the morning summary (summary.md).
+The engine is the plugin's own program for the numbers. It needs the free JavaScript runtime, version 18 or later, and nothing else. Cowork and Claude's code environment usually include it. It only reads the owner's no-surprises folder, and writes two files into it: the page (dashboard.html) and the morning summary (summary.md).
 
 How to run it, in words:
 

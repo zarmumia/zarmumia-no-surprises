@@ -11,7 +11,7 @@ The numbers are computed by the plugin's engine, never by hand in the conversati
 
 1. Check that `no-surprises/config.json` exists. If not, go back to the interview skill.
 2. Run the plugin's engine on the owner's folder, exactly as `references/run-engine.md` describes. Once the page is saved as a private page, run it again with the page's address, as that file says, so the summary ends with it.
-   If the JavaScript runtime is missing, tell the owner in one line that the page needs it (it is free to install) and stop; do not compute the numbers yourself instead.
+   If the JavaScript runtime is missing, tell the owner in plain words that the page needs one free program, offer to walk them through installing it step by step (download the official installer for their computer, open it, accept the defaults, then ask Claude to build the page again), and stop; do not compute the numbers yourself instead.
 3. The command prints one JSON line: `exceptions` (how many items), `stale` (old sources), `missing`, `invalid` (records skipped per file), `errors` (files that could not be read). Tell the owner about anything in `stale`, `invalid` or `errors` in one plain line each, with how to fix it (connect-sources skill). Never hide it.
 4. Show the page:
    - If an artifacts tool is available, ask once: "Shall I save the page as a private page in your Claude account, so you can open it from anywhere? Only you will see it." Only after a yes, publish `no-surprises/dashboard.html` as a **private** artifact (or a new version of the same one), write `"privatePage": true` and `"privatePageId": "<the artifact's id>"` in `config.json`, and run step 2 again with the page's address, so the summary points to it. Never share it or make it public.

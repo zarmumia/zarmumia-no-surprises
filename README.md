@@ -37,11 +37,11 @@ No CRM or accounting tool is needed. A bank statement is enough to start, and ea
 
 `no-surprises` is the entry point: it checks what is already set up and takes the owner to the next step.
 
-The numbers come from a small engine (the engine folder: it runs on the free JavaScript runtime, version 20 or later, with no dependencies and its own tests). Claude does not calculate them in the conversation. The engine reads only the owner's folder, writes only the page and the summary, and never uses the network.
+The numbers come from a small engine (the engine folder: it runs on the free JavaScript runtime, version 18 or later, with no dependencies and its own tests). Claude does not calculate them in the conversation. The engine reads only the owner's folder, writes only the page and the summary, and never uses the network.
 
 ## What it needs
 
-- Claude with this plugin installed, and the free JavaScript runtime, version 20 or later, on the computer that builds the page.
+- Claude with this plugin installed. Usually there is nothing else to install: Cowork and Claude's code environment already include the JavaScript runtime the engine needs. If it is missing on your computer, Claude stops, tells you, and walks you through installing it, step by step. It is free, takes a few minutes, and is done once.
 - Any of these, as connectors or as exported files:
   - bank and card statements (PDF, Excel or CSV);
   - Gmail or Outlook;
