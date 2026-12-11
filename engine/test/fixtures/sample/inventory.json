@@ -1,0 +1,5 @@
+[
+  { "sku": "p1", "name": "נייר A3 מט", "onHand": 2, "sold28d": 14 },
+  { "sku": "p2", "name": "מסגרות עץ", "onHand": 40, "sold28d": 0 },
+  { "sku": "p3", "name": "דיו שחור", "onHand": 12, "sold28d": 8, "reorderPoint": 5 }
+]

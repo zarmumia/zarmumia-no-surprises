@@ -1,0 +1,5 @@
+[
+  { "id": "g1", "platform": "Google", "rating": 5, "text": "עבודה מקצועית ומהירה", "date": "2026-12-02", "replied": false },
+  { "id": "g2", "platform": "Google", "rating": 3, "text": "יפה, אבל לקח יותר זמן ממה שהובטח", "date": "2026-12-07", "replied": false },
+  { "id": "g3", "platform": "Facebook", "rating": 5, "text": "ממליצה בחום", "date": "2026-11-10", "replied": true }
+]

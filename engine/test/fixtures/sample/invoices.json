@@ -1,0 +1,7 @@
+[
+  { "id": "r1", "direction": "receivable", "party": "מזרחי ייעוץ", "amount": 7200, "issued": "2026-10-15", "due": "2026-10-31", "paid": false, "source": "sheet" },
+  { "id": "r2", "direction": "receivable", "party": "גולן הפקות", "amount": 4300, "issued": "2026-12-01", "due": "2026-12-20", "paid": false, "source": "sheet" },
+  { "id": "r3", "direction": "receivable", "party": "לוי ושות'", "amount": 12000, "issued": "2026-11-01", "due": "2026-11-30", "paid": true, "paidDate": "2026-12-04", "source": "sheet" },
+  { "id": "p1", "direction": "payable", "party": "רואת החשבון", "amount": 1400, "issued": "2026-12-01", "due": "2026-12-15", "paid": false, "source": "sheet" },
+  { "id": "p2", "direction": "payable", "party": "ספק הדפסות", "amount": 2600, "issued": "2026-12-05", "due": "2027-01-05", "paid": false, "source": "sheet" }
+]

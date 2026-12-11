@@ -1,0 +1,140 @@
+[
+  {
+    "id": "b1",
+    "date": "2026-10-01",
+    "amount": -6500,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "שכירות",
+    "description": "הוראת קבע"
+  },
+  {
+    "id": "b2",
+    "date": "2026-11-01",
+    "amount": -6500,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "שכירות",
+    "description": "הוראת קבע"
+  },
+  {
+    "id": "b3",
+    "date": "2026-12-01",
+    "amount": -6500,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "שכירות",
+    "description": "הוראת קבע"
+  },
+  {
+    "id": "b3a",
+    "date": "2026-10-10",
+    "amount": -9800,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "משכורות",
+    "description": "משכורות"
+  },
+  {
+    "id": "b4",
+    "date": "2026-11-10",
+    "amount": -9800,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "משכורות",
+    "description": "משכורות"
+  },
+  {
+    "id": "b5",
+    "date": "2026-12-10",
+    "amount": -9800,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "משכורות",
+    "description": "משכורות"
+  },
+  {
+    "id": "b6",
+    "date": "2026-11-20",
+    "amount": 5950,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "כהן בע\"מ",
+    "description": "העברה"
+  },
+  {
+    "id": "b7",
+    "date": "2026-12-04",
+    "amount": 12000,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "לוי ושות'",
+    "description": "העברה"
+  },
+  {
+    "id": "c1",
+    "date": "2026-10-03",
+    "amount": -50,
+    "currency": "ILS",
+    "source": "card",
+    "counterparty": "Wix",
+    "description": "מנוי",
+    "accountLabel": "ויזה 4417"
+  },
+  {
+    "id": "c2",
+    "date": "2026-11-03",
+    "amount": -50,
+    "currency": "ILS",
+    "source": "card",
+    "counterparty": "Wix",
+    "description": "מנוי",
+    "accountLabel": "ויזה 4417"
+  },
+  {
+    "id": "c3",
+    "date": "2026-12-03",
+    "amount": -50,
+    "currency": "ILS",
+    "source": "card",
+    "counterparty": "Wix",
+    "description": "מנוי",
+    "accountLabel": "ויזה 4417"
+  },
+  {
+    "id": "c3dup",
+    "date": "2026-12-03",
+    "amount": -50,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "WIX",
+    "description": "חיוב כרטיס"
+  },
+  {
+    "id": "c4",
+    "date": "2026-11-15",
+    "amount": -180,
+    "currency": "ILS",
+    "source": "card",
+    "counterparty": "Canva",
+    "description": "מנוי",
+    "accountLabel": "ויזה 4417"
+  },
+  {
+    "id": "c5",
+    "date": "2026-12-15",
+    "amount": -180,
+    "currency": "ILS",
+    "source": "card",
+    "counterparty": "Canva",
+    "description": "future row should not matter"
+  },
+  {
+    "id": "bad1",
+    "date": "15/12/2026",
+    "amount": -1,
+    "currency": "ILS",
+    "source": "bank",
+    "counterparty": "broken"
+  }
+]

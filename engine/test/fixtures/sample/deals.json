@@ -1,0 +1,7 @@
+[
+  { "id": "d1", "name": "כהן בע\"מ", "stage": "in_work", "owner": "דנה", "source": "המלצה", "created_at": "2026-10-10", "first_contact_at": "2026-10-10", "stage_since": "2026-11-01", "signed_at": "2026-11-01", "expected_fee": 6000, "expected_payment_date": "2026-11-15" },
+  { "id": "d2", "name": "ברק נדל\"ן", "stage": "signed", "owner": "אבי", "source": "אתר", "created_at": "2026-10-20", "first_contact_at": "2026-10-21", "stage_since": "2026-11-05", "signed_at": "2026-11-05", "expected_fee": 9000, "expected_payment_date": "2026-11-25" },
+  { "id": "d3", "name": "שקד אופנה", "stage": "quote", "owner": "דנה", "source": "אינסטגרם", "created_at": "2026-11-20", "first_contact_at": "2026-11-20", "stage_since": "2026-11-22", "expected_fee": 15000 },
+  { "id": "d4", "name": "אור קליניקה", "stage": "new", "owner": "אבי", "source": "אתר", "created_at": "2026-12-08", "stage_since": "2026-12-08" },
+  { "id": "d5", "name": "ים תיירות", "stage": "quote", "owner": "אבי", "source": "המלצה", "created_at": "2026-12-05", "first_contact_at": "2026-12-06", "stage_since": "2026-12-06" }
+]

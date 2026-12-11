@@ -1,0 +1,5 @@
+[
+  { "id": "t1", "title": "דיווח מע\"מ", "kind": "tax", "due": "2026-12-15", "amount": 4100, "source": "interview" },
+  { "id": "t2", "title": "ביטוח עסק", "kind": "insurance", "due": "2027-01-08", "autoRenews": true, "amount": 3200, "source": "interview" },
+  { "id": "t3", "title": "חידוש חוזה שכירות", "kind": "contract", "due": "2027-03-01", "source": "interview" }
+]

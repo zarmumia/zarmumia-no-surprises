@@ -1,0 +1,9 @@
+[
+  { "source": "bank", "lastUpdated": "2026-12-10", "status": "ok" },
+  { "source": "card", "lastUpdated": "2026-11-28", "status": "ok", "note": "דף פירוט נובמבר" },
+  { "source": "sheet", "lastUpdated": "2026-12-09", "status": "ok" },
+  { "source": "gmail", "lastUpdated": "2026-12-11", "status": "ok" },
+  { "source": "reviews", "lastUpdated": "2026-12-08", "status": "ok" },
+  { "source": "employees", "lastUpdated": "2026-12-10", "status": "ok" },
+  { "source": "store", "lastUpdated": "2026-12-09", "status": "ok" }
+]

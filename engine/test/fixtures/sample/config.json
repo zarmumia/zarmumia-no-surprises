@@ -1,0 +1,15 @@
+{
+  "language": "he",
+  "currency": "ILS",
+  "businessName": "סטודיו לדוגמה",
+  "stages": [
+    { "name": "new", "label": "פנייה חדשה", "stuckDays": 2 },
+    { "name": "quote", "label": "הצעת מחיר", "stuckDays": 7, "probability": 0.3 },
+    { "name": "signed", "label": "נחתם", "probability": 0.9 },
+    { "name": "in_work", "label": "בעבודה", "stuckDays": 30, "probability": 0.95 },
+    { "name": "done", "label": "הסתיים" }
+  ],
+  "employees": ["דנה", "אבי"],
+  "thresholds": { "runwayWeeksWarn": 4, "inquiryHours": 24, "overdueDays": 30, "deadlineDays": 14 },
+  "sourceLabels": { "bank": "בנק", "card": "כרטיס אשראי", "sheet": "גיליון", "gmail": "מייל", "calendar": "יומן", "reviews": "ביקורות" }
+}
