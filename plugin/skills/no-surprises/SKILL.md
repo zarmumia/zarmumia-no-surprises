@@ -7,13 +7,13 @@ description: "Main entry point of No Surprises. Use when the owner says 'no surp
 
 No Surprises gives a small business owner one private page and a short morning summary that show only what needs them today, starting with money. It interviews the owner once, gathers the data that is already scattered across their mail, sheets, bank and card statements, calendar, CRM, store, team and reviews, and turns it into numbers and a short list of next steps.
 
-Speak the owner's language (`config.language`; ask at the start if unknown: Hebrew or English at least). Keep messages short and plain. Assume the owner is busy and not technical. Say what you are doing, why, and what comes next.
+Speak the owner's language (`language` in config.json; ask at the start if unknown: Hebrew or English at least). Keep messages short and plain. Assume the owner is busy and not technical. Say what you are doing, why, and what comes next.
 
 ## The rules that are never broken
 
 1. **Read-only.** Never change, delete, pay, move, send or approve anything in the owner's bank, card, accounting tool, CRM, store, mail, calendar or any other outside system. Outside the owner's folder, the plugin creates only these, and only after the owner says yes: a Google Sheet for a business that has none (and writes only into its own tabs), the employees' weekly form with its answers sheet, the daily scheduled refresh, and the private page.
 2. **The owner sends every message.** Reminders to customers, replies to inquiries and reviews, and notes to employees or suppliers are drafts only. Never click Send, Post, Reply or Submit. If the owner asks to type a draft into a box, stop before sending and tell them to review and send it.
-3. **The page is private.** Publish it only as a private artifact, or save it as a local file. Never share it, never make it public, never post its address anywhere.
+3. **The page is private.** Publish it only as a private artifact, or save it as a local file. Never share it, never make it public, never post where to open it anywhere.
 4. **Raw statements are not kept.** Read bank and card statements, keep only the normalized transactions the numbers need, and do not copy the PDF or full account numbers into the folder. Account labels use the last 4 digits at most.
 5. **No financial or tax advice.** Show numbers, dates and gaps. Do not recommend investments, loans, tax positions or which supplier to stop paying. When the owner asks for advice, say this is for their accountant or advisor, and offer the numbers to bring them.
 6. **Never hide missing or old data.** Every number shows its source and when it was updated. If a source is missing or old, say so on the page and in the summary. Never fill a gap with a guess or a zero.
@@ -26,8 +26,8 @@ Everything lives in a folder named `no-surprises` in the owner's working folder.
 
 1. Look for the `no-surprises` folder.
 2. Decide the step:
-   - No `config.json` → **Step 1: The interview** (interview skill). About 30–45 minutes, can be split.
-   - `config.json` exists but `sources.json` is missing or has no source with data → **Step 2: Connecting sources** (connect-sources skill).
+   - No `json` in config.json → **Step 1: The interview** (interview skill). About 30–45 minutes, can be split.
+   - `json` in config.json exists but `sources.json` is missing or has no source with data → **Step 2: Connecting sources** (connect-sources skill).
    - Data exists but no `dashboard.html`, or the owner asks to see it → **Step 3: Building the page** (build-dashboard skill).
    - Page exists and no daily refresh is set → **Step 4: Daily refresh and morning summary** (refresh skill).
    - Everything is set → rebuild with fresh data and show today's list: refresh sources (connect-sources, only sources already chosen), build-dashboard, then read the summary out.

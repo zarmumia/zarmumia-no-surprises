@@ -4,17 +4,17 @@ The page is one self-contained file, `no-surprises/dashboard.html`, that you wri
 
 ## Language and direction
 
-- The language is `config.language` (Hebrew or English). Hebrew pages run right to left; English pages left to right.
+- The language is `language` in config.json (Hebrew or English). Hebrew pages run right to left; English pages left to right.
 - Hebrew next steps use the infinitive ("לשלוח תזכורת", "לענות היום"), so they read well for any owner.
 - Amounts: whole units with thousands separators and the currency sign (38,500 ₪). In Hebrew, every amount, everywhere on the page (figures, tables, chart labels, items, notes), is written as the minus sign if any, the number, a space and the currency sign, and the whole amount is wrapped as one left-to-right isolated piece (an element with left-to-right direction and isolation, or the Unicode left-to-right isolate marks around it). So it always reads −1,200 ₪, never ₪ 1,200− or ₪ −1,200. The same for percentages and week ranges.
 - Dates: in Hebrew day/month/year with two digits (08/02/2027); in English "8 Feb 2027".
-- Use the owner's names for stages and sources from `config.json` (`label`, `sourceLabels`). Without one, a source is called: bank בנק / Bank; card כרטיס אשראי / Credit card; clearing סליקה / Card clearing; transactions תנועות / Transactions; balances יתרה בבנק / Bank balance; invoices חשבוניות / Invoices; deals עסקאות / Deals; inquiries פניות / Inquiries; deadlines מועדים / Deadlines; employees דיווחי עובדים / Employees' reports; inventory מלאי / Inventory; reviews ביקורות / Reviews; sheet גיליון / Sheet; Google Sheets גיליון גוגל / Google Sheet; Excel אקסל / Excel; gmail מייל / Mail; calendar יומן / Calendar; crm CRM; store חנות / Store; accounting הנהלת חשבונות / Accounting; whatsapp וואטסאפ / WhatsApp; config הגדרות / Settings.
+- Use the owner's names for stages and sources from `json` in config.json (`label`, `sourceLabels`). Without one, a source is called: bank בנק / Bank; card כרטיס אשראי / Credit card; clearing סליקה / Card clearing; transactions תנועות / Transactions; balances יתרה בבנק / Bank balance; invoices חשבוניות / Invoices; deals עסקאות / Deals; inquiries פניות / Inquiries; deadlines מועדים / Deadlines; employees דיווחי עובדים / Employees' reports; inventory מלאי / Inventory; reviews ביקורות / Reviews; sheet גיליון / Sheet; Google Sheets גיליון גוגל / Google Sheet; Excel אקסל / Excel; gmail מייל / Mail; calendar יומן / Calendar; crm CRM; store חנות / Store; accounting הנהלת חשבונות / Accounting; whatsapp וואטסאפ / WhatsApp; config הגדרות / Settings.
 - A report week is shown as its dates, Monday to Sunday: in Hebrew "4/1–10/1"; in English "4–10 Jan" (or "29 Dec – 4 Jan").
 
 ## Order, top to bottom
 
 **1. The band** (full width, Zarmumia teal, white text)
-- A small line: the business name, then "עודכן" or "Updated" with today's date, and on the other side a **Download PDF** button ("הורדה כ-PDF").
+- A small line: the business name, then "עודכן" or "Updated" with today's date, and on the other side a **Save as PDF** button ("שמירה כ-PDF").
 - The headline: "שלושת הדברים החשובים היום" or "The 3 things that matter today" (one or two when there are fewer). Nothing at all: "שום דבר לא מחכה לך היום" / "Nothing needs you today". Nothing connected: "Nothing is connected yet".
 - Up to 4 figures, each with its label and an as-of chip: **cash in the bank** ("כסף בבנק"); **weeks of cash, by the forecast** (for example "9 שבועות", "13+ weeks" when it never goes below zero, marked as a warning under the warning line); **owed to the business** ("חייבים לעסק"), only when invoices are connected; **to pay, next 30 days** ("העסק חייב (30 יום)"), when invoices or deadlines are connected. An old figure is marked old.
 
@@ -96,6 +96,6 @@ Plain text, at most 12 lines, in the page's language:
 5. No items: "שום דבר לא מחכה לך היום." (or, when nothing is connected, a line asking Claude to set up the page).
 6. All clear: one all clear line with a check mark, or "הכול בסדר ב-N תחומים."
 7. One line on the sources: "לא עדכני: …." for old or missing ones, "לא הצלחנו לקרוא: …." for unreadable files, and each skipped-records source as "<name>: <note>." (for example "תנועות: רשומה אחת לא נקראה ודולגה.").
-8. When the page is saved as a private page, its address on the last line: "הדף: …".
+8. When the page is saved as a private page, where to open it, on the last line: "הדף: …".
 
 The worked example's summary is in `worked-example.md`.

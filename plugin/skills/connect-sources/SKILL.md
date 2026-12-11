@@ -1,11 +1,11 @@
 ---
 name: connect-sources
-description: Second step of No Surprises, and the fetch part of every refresh. Use when the owner says "connect my bank", "here is my statement", "connect my mail", "connect my CRM", "add my sheet", "set up the employees' form", "add reviews", "refresh my data", or when the no-surprises skill finds config but no data. For each source the owner chose, reads it (read-only), normalizes it into the folder's JSON files, and shows what arrived and what is still missing.
+description: Second step of No Surprises, and the reading part of every refresh. Use when the owner says "connect my bank", "here is my statement", "connect my mail", "connect my CRM", "add my sheet", "set up the employees' form", "add reviews", "refresh my data", or when the no-surprises skill finds config but no data. For each source the owner chose, reads it (read-only), normalizes it into the folder's JSON files, and shows what arrived and what is still missing.
 ---
 
 # Connecting sources
 
-Bring each source the owner chose in the interview (`config.json` → `sources`) into the `no-surprises` folder, in the shape described in the main skill's `files.md` reference.
+Bring each source the owner chose in the interview (`json` in config.json → `sources`) into the `no-surprises` folder, in the shape described in the main skill's `files.md` reference.
 
 ## Order
 

@@ -107,11 +107,11 @@ For each signed deal:
 
 ## 10. Deals
 
-Stages, their labels, stuck limits (days) and probabilities come from `config.json`.
+Stages, their labels, stuck limits (days) and probabilities come from `json` in config.json.
 - **Funnel:** how many deals are in each configured stage. Deals in a stage that is not configured are counted and reported in data quality.
 - **Stuck:** a deal whose days in its stage (today minus the date it entered the stage) are more than that stage's limit. Order: most days over the limit first.
 - **Expected income** = the sum over deals of expected fee × the stage's probability (0 when the stage has none), **leaving out deals already paid** (section 9). Round to a whole number. The page shows how each deal adds up.
-- **Answered in time:** of the deals created in the last 7 days (setting `responseWindowDays`), the share whose first contact came within 24 hours of creation (setting `thresholds.inquiryHours`). No deals in the window: no number.
+- **Answered in time:** of the deals created in the last 7 days (setting `responseWindowDays`), the share whose first contact came within 24 hours of creation (setting `inquiryHours` under `thresholds`). No deals in the window: no number.
 - **Signed this week:** deals signed in the last 7 days.
 - **Complete records:** the share of deals with owner, source and expected fee all filled in (setting `requiredDealFields`), and, for each missing field, how many and at whom.
 
@@ -121,8 +121,8 @@ Deadlines not marked done, from 30 days ago up to 30 days ahead, soonest first. 
 
 ## 12. Inquiries, team, stock, reviews
 
-- **Inquiries waiting:** no answer yet, and whole hours since received are 24 or more (setting `thresholds.inquiryHours`). Longest waiting first. More than 72 hours is urgent.
-- **Team, the report week:** the newest week that has a report and is no later than this week and no earlier than the week of 14 days ago; if none, this week. From that week's reports: what is stuck, what needs the owner, and which employees in `config.employees` sent no report.
+- **Inquiries waiting:** no answer yet, and whole hours since received are 24 or more (setting `inquiryHours` under `thresholds`). Longest waiting first. More than 72 hours is urgent.
+- **Team, the report week:** the newest week that has a report and is no later than this week and no earlier than the week of 14 days ago; if none, this week. From that week's reports: what is stuck, what needs the owner, and which employees in `employees` in config.json sent no report.
 - **Stock running out:** on hand below the reorder point, or, with no reorder point, below a week of sales (sold in 28 days divided by 4). **Not selling:** not running out, on hand above zero, nothing sold in 28 days.
 - **Reviews:** waiting for a reply = not replied, newest first. Average = the ratings of the last 90 days, one decimal.
 

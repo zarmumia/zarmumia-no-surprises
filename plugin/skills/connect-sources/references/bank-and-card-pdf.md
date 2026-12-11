@@ -4,11 +4,11 @@ Most small businesses can give a statement even without any connector. This is t
 
 ## Getting it
 
-Ask the owner to download from the bank or card website or app the statement for the **last 3 months** (8 weeks minimum: the weekly outflow average uses 56 days) and upload it here, or save it in the working folder. Excel or CSV is easier to read than PDF; PDF and a clear photo also work. Ask for one per account and card.
+Ask the owner to save, from the bank or card site or app, the statement for the **last 3 months** (8 weeks minimum: the weekly outflow average uses 56 days) and upload it here, or save it in the working folder. Excel or CSV is easier to read than PDF; PDF and a clear photo also work. Ask for one per account and card.
 
 ## Reading it
 
-- Hebrew statements: dates are `dd/mm/yyyy` or `d.m.yy`; amounts look like `1,234.50`, `-1,234.50`, `1,234.50-` (minus at the end), `(1,234.50)`, often with `₪` or `ש"ח`. Separate debit/credit columns (חובה/זכות) are common: debit is money out (negative), credit is money in (positive). Card statements list charges as positive numbers: they are money **out**, so write them negative.
+- Hebrew statements: dates are day/month/year, or day, month and two-digit year with dots between them; amounts look like `1,234.50`, `-1,234.50`, `1,234.50-` (minus at the end), `(1,234.50)`, often with `₪` or `ש"ח`. Separate debit/credit columns (חובה/זכות) are common: debit is money out (negative), credit is money in (positive). Card statements list charges as positive numbers: they are money **out**, so write them negative.
 - Text from PDFs can come out right-to-left or with invisible direction marks. Read row by row; if a row is unclear, ask the owner rather than guess.
 - Installment payments (תשלומים) on a card: write only the installment charged in this statement, with the description noting "installment 3 of 12".
 - Foreign currency charges: use the amount charged in the account currency.

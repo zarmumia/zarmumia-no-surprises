@@ -22,7 +22,7 @@ Every morning it answers one question: **what needs me today?** Money comes firs
   - reviews waiting for a reply;
   - data quality.
 - **Every number shows its source and date.** Old or broken sources are marked, never hidden.
-- **Download as PDF** from a button on the page.
+- **Save as PDF** from a button on the page.
 - Hebrew (right to left) and English. Works on a phone.
 
 No CRM or accounting tool is needed. A bank statement is enough to start, and each source the owner adds makes the page sharper.
@@ -48,7 +48,7 @@ Every rule behind the numbers is written out in the build-dashboard skill, with 
   - Gmail or Outlook;
   - Google Sheets or Excel;
   - Google or Outlook calendar;
-  - a CRM (monday.com, HubSpot, Zoho and others, or an Excel export);
+  - a CRM (monday, HubSpot, Zoho and others, or an Excel export);
   - Shopify, Square or a point-of-sale export;
   - an accounting tool or its export;
   - reviews;
@@ -56,7 +56,7 @@ Every rule behind the numbers is written out in the build-dashboard skill, with 
 
 ## The owner's folder
 
-All data lives in one folder, `no-surprises`, in the owner's working folder. It holds `config.json`, normalized JSON files (balances, transactions, invoices, deals, inquiries, deadlines, employees, inventory, reviews, sources), and the generated `dashboard.html` and `summary.md`. The full contract is in `skills/no-surprises/references/files.md`.
+All data lives in one folder, `no-surprises`, in the owner's working folder. It holds `json` in config.json, normalized JSON files (balances, transactions, invoices, deals, inquiries, deadlines, employees, inventory, reviews, sources), and the generated `dashboard.html` and `summary.md`. The full contract is in `skills/no-surprises/references/files.md`.
 
 ## Privacy
 

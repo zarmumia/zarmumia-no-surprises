@@ -6,9 +6,9 @@ Use the Gmail or Microsoft 365 connector's **search and read** tools only. Never
 
 ## Inquiries
 
-1. Ask the owner what an inquiry looks like: a website form mail (which sender/subject?), a direct mail to a known address, a lead platform.
-2. Search the last 14 days for those. For each thread: `from` (name, or the business name), `channel: "mail"`, `received_at` (first message time, full timestamp), `answered_at` (the first reply sent from the owner's address in the thread, if any), `summary` (one short line: what they want).
-3. Write `inquiries.json` (replace earlier mail-sourced records). Do not store mail addresses or phone numbers; the name and the summary are enough to find the thread.
+1. Ask the owner what an inquiry looks like: a site form mail (which sender/subject?), a direct mail from a known sender, a lead platform.
+2. Search the last 14 days for those. For each thread: `from` (name, or the business name), `channel: "mail"`, `received_at` (first message time, full timestamp), `answered_at` (the first reply the owner sent in the thread, if any), `summary` (one short line: what they want).
+3. Write `inquiries.json` (replace earlier mail-sourced records). Do not store senders' mail accounts or phone numbers; the name and the summary are enough to find the thread.
 
 ## Review alerts
 

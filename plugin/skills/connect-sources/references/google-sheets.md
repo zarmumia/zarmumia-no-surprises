@@ -6,11 +6,11 @@ Use the Google Sheets connector's **read** tools (get spreadsheet, get values). 
 
 ## Reading
 
-1. Ask for the sheet's address and which tab holds what.
+1. Ask which sheet it is (its name, or where to open it) and which tab holds what.
 2. Read the header row. Map columns to the folder's fields; show the owner the mapping in one short table and ask them to confirm before writing ("'סכום' → amount, 'תאריך פירעון' → due, 'שולם?' → paid").
 3. Read the rows. Convert dates to `YYYY-MM-DD`, amounts to numbers (see `bank-and-card-pdf.md` for formats), yes/no columns to `true`/`false`.
 4. Rows missing a required field: skip them and count them; report "4 rows skipped: no due date" in the source note, and tell the owner which rows.
-5. Save the mapping in `config.json` under `sheetMapping`, so the next refresh needs no questions.
+5. Save the mapping in `json` in config.json under `sheetMapping`, so the next refresh needs no questions.
 
 ## Freshness
 
