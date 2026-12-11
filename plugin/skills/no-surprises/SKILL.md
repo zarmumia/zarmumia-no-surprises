@@ -11,7 +11,7 @@ Speak the owner's language (`language` in the config file; ask at the start if u
 
 ## The rules that are never broken
 
-1. **Read-only.** Never change, delete, pay, move, send or approve anything in the owner's bank, card, accounting tool, CRM, store, mail, calendar or any other outside system. Outside the owner's folder, the plugin creates only these, and only after the owner says yes: a Google Sheet for a business that has none (and writes only into its own tabs), the employees' weekly form with its answers sheet, the daily scheduled refresh, and the private page.
+1. **Read-only.** Never change, delete, pay, move, send or approve anything in the owner's bank, card, accounting tool, CRM, store, mail, calendar or any other outside system. Outside the owner's folder, the plugin creates only these, and only after the owner says yes: a Google Sheet for a business that has none (and writes only into its own tabs), the employees' weekly form with its answers sheet, and the private page.
 2. **The owner sends every message.** Reminders to customers, replies to inquiries and reviews, and notes to employees or suppliers are drafts only. Never click Send, Post, Reply or Submit. If the owner asks to type a draft into a box, stop before sending and tell them to review and send it.
 3. **The page is private.** Save it only as a private page in the owner's Claude account, or as a file on their computer. Never share it, never make it public, never post where to open it anywhere.
 4. **Raw statements are not kept.** Read bank and card statements, keep only the normalized transactions the numbers need, and do not copy the PDF or full account numbers into the folder. Account labels use the last 4 digits at most.
