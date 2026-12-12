@@ -111,7 +111,7 @@ A small sample business, with every result the rules in the calculations referen
 
 - Week of 14/12: in 0 (גולן הפקות is due on 20/12, but the bank already shows it as paid, so it is not counted again); out 1,400 (רואת החשבון, bill, sheet 09/12/2026) + 4,100 (VAT, deadline, from the interview).
 - Week of 28/12: rent 6,500 (1/1) + Wix 50 (3/1). Week of 4/1: printing 2,600 + insurance 3,200 + salaries 9,800 (10/1). Week of 1/2: rent + Wix. Week of 8/2: salaries (10/2). Week of 1/3: rent + Wix. Salaries on 10/3 fall after the last day (2027-03-07).
-- **Weeks of cash: 9.** The first week below zero is the week of 2027-02-08 (−1,200). Lowest point −12,050, in the week of 2027-03-01.
+- **Weeks of cash: 9.** The first week below zero is the week of 2027-02-08 (−5,500). Lowest point −12,050, in the week of 2027-03-01.
 - The forecast is complete. Not included, late money: **16,200** (7,200 מזרחי ייעוץ + 9,000 ברק נדל"ן). Dates without an amount: חידוש חוזה שכירות (01/03/2027, no amount yet).
 
 **Promised vs received:** כהן בע"מ paid, 5,950 on 2026-11-20 (within 2% of 6,000, payer's name matches, so not probable). ברק נדל"ן not paid: 9,000 expected by 2026-11-25, 16 days late. Nothing is "not due yet".
