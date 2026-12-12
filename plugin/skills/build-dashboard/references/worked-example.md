@@ -24,6 +24,7 @@ A small sample business, with every result the rules in the calculations referen
 | b5 | 2026-12-10 | −9,800 | bank | משכורות | משכורות | |
 | b6 | 2026-11-20 | +5,950 | bank | כהן בע"מ | העברה | |
 | b7 | 2026-12-04 | +12,000 | bank | לוי ושות' | העברה | |
+| b8 | 2026-12-09 | +4,300 | bank | גולן הפקות | העברה | |
 | c1 | 2026-10-03 | −50 | card | Wix | מנוי | ויזה 4417 |
 | c2 | 2026-11-03 | −50 | card | Wix | מנוי | ויזה 4417 |
 | c3 | 2026-12-03 | −50 | card | Wix | מנוי | ויזה 4417 |
@@ -68,13 +69,15 @@ A small sample business, with every result the rules in the calculations referen
 
 ## The results
 
-**Records:** bad1 is skipped (1 transactions record could not be read). c5 is after today, so it does not count. c3dup is the same charge as c3 (same date, amount and payee, different source), so it counts once: 1 duplicate removed. 12 transactions count.
+**Records:** bad1 is skipped (1 transactions record could not be read). c5 is after today, so it does not count. c3dup is the same charge as c3 (same date, amount and payee, different source), so it counts once: 1 duplicate removed. 13 transactions count.
 
 **Cash:** 38,500, as of 2026-12-10.
 
 **Repeating charges:** משכורות 9,800 a month, last 2026-12-10, next 2027-01-10. שכירות 6,500 a month, last 2026-12-01, next 2027-01-01. Wix 50 a month, last 2026-12-03, next 2027-01-03. Canva is not repeating (one counted charge).
 
-**Owed to the business:** total 11,500. Not late 4,300 (גולן הפקות). 31 to 60 days: 7,200 (מזרחי ייעוץ, 41 days late). Paid invoices do not count.
+**Invoices paid in the bank:** גולן הפקות (r2, 4,300, still marked unpaid in the sheet) is paid in the bank: b8, 4,300 on 2026-12-09, on or after its issued date, and the payer's name matches, so not probable. As of 2026-12-10. מזרחי ייעוץ (r1) has no fitting payment, so it stays open. b7 does not match any invoice: r3 is already marked paid.
+
+**Owed to the business:** total 7,200. 31 to 60 days: 7,200 (מזרחי ייעוץ, 41 days late). Paid invoices, and גולן הפקות which the bank shows as paid, do not count.
 
 **To pay in 30 days:** total 27,650.
 
@@ -93,22 +96,22 @@ A small sample business, with every result the rules in the calculations referen
 | week of | in | out | closing |
 |---|---|---|---|
 | 2026-12-07 | 0 | 0 | 38,500 |
-| 2026-12-14 | 4,300 | 5,500 | 37,300 |
-| 2026-12-21 | 0 | 0 | 37,300 |
-| 2026-12-28 | 0 | 6,550 | 30,750 |
-| 2027-01-04 | 0 | 15,600 | 15,150 |
-| 2027-01-11 | 0 | 0 | 15,150 |
-| 2027-01-18 | 0 | 0 | 15,150 |
-| 2027-01-25 | 0 | 0 | 15,150 |
-| 2027-02-01 | 0 | 6,550 | 8,600 |
-| 2027-02-08 | 0 | 9,800 | −1,200 |
-| 2027-02-15 | 0 | 0 | −1,200 |
-| 2027-02-22 | 0 | 0 | −1,200 |
-| 2027-03-01 | 0 | 6,550 | −7,750 |
+| 2026-12-14 | 0 | 5,500 | 33,000 |
+| 2026-12-21 | 0 | 0 | 33,000 |
+| 2026-12-28 | 0 | 6,550 | 26,450 |
+| 2027-01-04 | 0 | 15,600 | 10,850 |
+| 2027-01-11 | 0 | 0 | 10,850 |
+| 2027-01-18 | 0 | 0 | 10,850 |
+| 2027-01-25 | 0 | 0 | 10,850 |
+| 2027-02-01 | 0 | 6,550 | 4,300 |
+| 2027-02-08 | 0 | 9,800 | −5,500 |
+| 2027-02-15 | 0 | 0 | −5,500 |
+| 2027-02-22 | 0 | 0 | −5,500 |
+| 2027-03-01 | 0 | 6,550 | −12,050 |
 
-- Week of 14/12: in 4,300 (גולן הפקות); out 1,400 (רואת החשבון) + 4,100 (VAT).
+- Week of 14/12: in 0 (גולן הפקות is due on 20/12, but the bank already shows it as paid, so it is not counted again); out 1,400 (רואת החשבון, bill, sheet 09/12/2026) + 4,100 (VAT, deadline, from the interview).
 - Week of 28/12: rent 6,500 (1/1) + Wix 50 (3/1). Week of 4/1: printing 2,600 + insurance 3,200 + salaries 9,800 (10/1). Week of 1/2: rent + Wix. Week of 8/2: salaries (10/2). Week of 1/3: rent + Wix. Salaries on 10/3 fall after the last day (2027-03-07).
-- **Weeks of cash: 9.** The first week below zero is the week of 2027-02-08 (−1,200). Lowest point −7,750, in the week of 2027-03-01.
+- **Weeks of cash: 9.** The first week below zero is the week of 2027-02-08 (−1,200). Lowest point −12,050, in the week of 2027-03-01.
 - The forecast is complete. Not included, late money: **16,200** (7,200 מזרחי ייעוץ + 9,000 ברק נדל"ן). Dates without an amount: חידוש חוזה שכירות (01/03/2027, no amount yet).
 
 **Promised vs received:** כהן בע"מ paid, 5,950 on 2026-11-20 (within 2% of 6,000, payer's name matches, so not probable). ברק נדל"ן not paid: 9,000 expected by 2026-11-25, 16 days late. Nothing is "not due yet".

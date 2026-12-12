@@ -9,7 +9,7 @@ Every morning it answers one question: **what needs me today?** Money comes firs
 ## What the owner gets
 
 - **The 3 things that matter most today**, at the top of the page and in the morning summary. Money comes first.
-- **Promised vs received:** each signed deal checked against the money that actually came into the bank.
+- **Promised vs received:** each signed deal and each open invoice checked against the money that actually came into the bank, so money that already arrived is never counted twice.
 - **The bank balance for the next 13 weeks.** It includes what the business owes (bills, VAT, insurance) and repeating charges, and says plainly what it leaves out: overdue money, and dates that have no amount yet.
 - Below that, everything else by topic:
   - who owes the business, and what the business owes;

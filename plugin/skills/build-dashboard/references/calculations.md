@@ -70,17 +70,18 @@ Later dates of a repeating charge are always stepped from its **last charge** (l
 ## 6. The 13-week forecast
 
 1. Week 1 starts on the Monday of today's week. There are 13 weeks; the last day is 90 days after that Monday.
-2. **In:** each unpaid invoice owed to the business whose due date is from today to the last day goes into the week of its due date. Late invoices are not counted as coming in (they show in "owed to the business" and in the note under the chart).
+2. **In:** each open invoice (an unpaid invoice owed to the business that the bank does not show as paid, section 9) whose due date is from today to the last day goes into the week of its due date. Late invoices are not counted as coming in (they show in "owed to the business" and in the note under the chart).
 3. **Out:** each outgoing item (section 5) due up to the last day goes into the week of its date. Overdue items go into week 1.
 4. **Out:** each repeating charge (section 4), on each of its dates from today to the last day, unless an outgoing item covers it on that date.
 5. **Balance:** start from cash (section 3). For each week in order: balance = previous balance + in − out. That is the week's closing balance.
+6. **Each week keeps its lines:** every invoice, bill, deadline and repeating charge placed in it, with what it is (the party or payee), its date, its amount, its kind, and its source with that source's date. The page shows them under the week, so the owner can see exactly what makes up each week's in and out.
 
 **Weeks of cash** (as of the cash date) = the number of the first week, counting the first week as 0, whose closing balance is zero or below. If none, the cash lasts more than 13 weeks. Without a balance there is no forecast and no weeks number.
 
 **The forecast is complete** only when there are transactions and also bills or deadlines. Otherwise the page says what it is missing.
 
 **What the forecast leaves out**, always said under the chart:
-- **Late money:** unpaid invoices already past due, plus signed deals that were not paid (section 9). Say the total: "not including overdue debts: X. If it comes in, the balance will be higher."
+- **Late money:** open invoices already past due, plus signed deals that were not paid (section 9). Say the total: "not including overdue debts: X. If it comes in, the balance will be higher."
 - **Dates without an amount:** deadlines (done ones included) from today to 91 days ahead that have no amount, each with its title and date and "no amount yet".
 - **Old or missing spend data:** if there are no transactions, say there is no spend data yet; if there are transactions but no bills or deadlines, say it includes only repeating charges.
 - **Unreadable files** among balances, transactions, invoices and deadlines: name them.
@@ -89,13 +90,13 @@ Later dates of a repeating charge are always stepped from its **last charge** (l
 
 ## 7. Owed to the business (aging)
 
-For each unpaid invoice owed to the business with a valid due date: days late = today minus the due date. Buckets: not late (0 or less), 1 to 30, 31 to 60, 61 to 90, more than 90. **Owed total** = the sum of all buckets. List the invoices from the most days late.
+For each open invoice (section 9) with a valid due date: days late = today minus the due date. Buckets: not late (0 or less), 1 to 30, 31 to 60, 61 to 90, more than 90. Invoices the bank shows as paid are not owed (section 9). **Owed total** = the sum of all buckets. List the invoices from the most days late.
 
 ## 8. To pay in the next 30 days
 
 All outgoing items (section 5) due up to today plus 30 days (overdue included), plus repeating charges on their dates from today to today plus 30 days that are not covered. Soonest first. **To pay total** = the sum of their absolute amounts.
 
-## 9. Promised vs received
+## 9. Promised vs received, and invoices paid in the bank
 
 Money in = counted transactions (section 2) with a positive amount. Signed deals = deals with a valid signing date and an expected fee above zero, oldest signing first.
 
@@ -104,6 +105,13 @@ For each signed deal:
 2. Prefer a fitting payment whose payer is the same business as the deal (section 1). If there is none, take the first fitting payment by date, and mark the match **probable** (shown as "probably paid, the amount matches; payer: …").
 3. A matched deal is **paid**. Use each payment for one deal only.
 4. Not matched: the expected date is the deal's expected payment date, or signing plus 30 days when there is none. If today is more than 7 days after the expected date, the deal is **not paid** (days late = today minus the expected date). Otherwise it is **not due yet**.
+
+**Invoices the bank shows as paid.** An invoice is often paid before the sheet or the accounting tool says so. Without this step the same money would be counted twice: once in the bank balance, and again as money coming in. So each unpaid invoice owed to the business, oldest due date first, is checked against the money in:
+1. A payment fits when it was not used by another invoice, its date is on or after the invoice's issued date (any date, when there is no issued date), and its amount is within 2% of the invoice's amount.
+2. Prefer a fitting payment whose payer is the same business as the invoice's party (section 1). If there is none, take the first fitting payment by date, and mark the match **probable** (shown as "probably paid, the amount matches; payer: …").
+3. A matched invoice is **paid in the bank**: it is not an open invoice, so it is not counted as money coming in, not owed and not late. The page lists it with the payment's date, amount and payer, and the next step: mark it as paid in its source. As of the money-in date.
+4. Every other unpaid invoice owed to the business is an **open invoice**.
+5. Invoices and deals are matched separately: one payment can be both a deal's payment and the payment of that deal's invoice, because it is the same money. Inside invoices, each payment is used for one invoice only.
 
 ## 10. Deals
 
@@ -149,7 +157,7 @@ Settings, with their defaults: weeks-of-cash warning 4, inquiry hours 24, late i
 - Otherwise a week with a closing below zero: **goes below zero in the week of …** (urgent), with that week's closing.
 - Otherwise, when the forecast is complete, all clear: "cash stays above zero for the next 13 weeks".
 - **Signed, money not in** (urgent): each not-paid deal from section 9, when both deals and transactions are connected. As of the money-in date.
-- **Late invoice** (soon): each invoice owed to the business more than 30 days late. As of its source's date.
+- **Late invoice** (soon): each open invoice more than 30 days late. As of its source's date.
 - **To pay** (soon; urgent when overdue): each bill or money deadline due within 7 days (overdue included). Repeating charges are expected and never become an item, but they do stop the "no payments" all clear.
 - **New repeating charge** (soon): a repeating charge whose payee first appeared in the last 60 days, when the transactions go back at least 30 days before that first charge.
 
@@ -165,7 +173,7 @@ Settings, with their defaults: weeks-of-cash warning 4, inquiry hours 24, late i
 **All clear lines.** Each line has a topic and an as-of date, and is written only when its condition holds:
 - cash: the forecast is complete and there is no cash item (date: cash). Topic cash.
 - signed deals: deals and transactions are connected and no deal is not paid (date: money in). Topic signed deals.
-- late invoices: invoices are connected and none is more than 30 days late (date: invoices area). Topic late invoices.
+- late invoices: invoices are connected and no open invoice is more than 30 days late (date: invoices area). Topic late invoices.
 - payments: invoices or deadlines are connected and nothing is due within 7 days, repeating charges included (date: invoices area). Topic payments.
 - dates: deadlines are connected, no deadline in the dates list is within 14 days (missed ones, bills and payments included), and no renewal item (date: dates area). Topic dates.
 - inquiries, deals, team, stock, reviews: the file is connected and the area has no item (date: that area's date). For team: nobody needs the owner and nobody is missing.

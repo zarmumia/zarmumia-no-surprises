@@ -23,14 +23,14 @@ The page is one self-contained file, the page file in the no-surprises folder, t
 - Then **promised vs received** ("הובטח מול התקבל", subtitle "עסקאות שנחתמו, מול הכסף שבאמת נכנס לבנק."): not-paid deals first (marked, with the expected date and the fee), then not-due-yet deals, then paid deals with the payment date and amount ("כנראה שולם (הסכום תואם; המשלם: …)" for a probable match).
 - Second column, staying in view while scrolling on a wide screen: **the bank balance for the next 13 weeks** ("היתרה בבנק, 13 השבועות הבאים"), with the cash as-of chip.
   - A bar per week, from a zero line: up for a positive closing balance, down for a negative one (brick). Label the first week, the last week and the lowest week with their amounts. Short week dates under the bars. Each bar shows its week and amount on hover.
-  - Under the chart, the finding: "הנקודה הנמוכה: −7,750 ₪, בשבוע של 01/03/2027" (brick when below zero), or "לא יורדת מתחת ל-…".
+  - Under the chart, the finding: "הנקודה הנמוכה: −12,050 ₪, בשבוע של 01/03/2027" (brick when below zero), or "לא יורדת מתחת ל-…".
   - Then every note on what the forecast leaves out (section 6 of the calculations reference), each on its own line.
-  - Then a closed section "13 השבועות במספרים" with the table: week of, in, out, balance (negative balances in brick).
+  - Then a closed section "13 השבועות במספרים" with the table: week of, in, out, balance (negative balances in brick). Each week opens to show its lines ("ממה זה מורכב" / "What makes up this week"): what, date, amount, kind (חשבונית / invoice, תשלום / bill, מועד / deadline, חיוב קבוע / repeating charge), and the source with its date. A week with no lines says "אין תנועות צפויות" / "Nothing expected".
 
 **3. Everything else** (full width): "עוד N דברים" / "N more things", the remaining items grouped by area in the fixed order, each group with its name and a count (a brick count when the group has something urgent). Then the all clear lines, each with a check mark. When there are no items, the title is "מה בסדר" / "What is in order".
 
 **4. The details** (a grid of panels; two or three columns on a wide screen, one on a phone). Each panel shows its area's as-of chip. A topic that is not connected says "עדיין לא מחובר" with one line on how to connect it. A connected topic with nothing to show says "אין כאן כלום כרגע".
-1. **חייבים לעסק** / Owed to me: the aging buckets, then the invoices from the most days late.
+1. **חייבים לעסק** / Owed to me: the aging buckets, then the invoices from the most days late. Then, when there are any, "שולמו בבנק, עדיין לא מסומנות כשולמות" / "Paid in the bank, not marked as paid yet": each invoice with the payment's date, amount and payer ("כנראה שולמה (הסכום תואם; המשלם: …)" for a probable match), and "לסמן כשולמה ב…" with the source's name / "Mark it as paid in …".
 2. **העסק חייב (30 יום)** / I owe: the 30-day list with date, what, amount; overdue ones marked; repeating ones marked as repeating.
 3. **מועדים וחידושים** / Dates and renewals: the dates list; renewals with "מתחדש לבד" and "להחליט עד …"; missed ones marked.
 4. **פניות בלי תשובה** / Inquiries: who, the summary, the channel, hours waiting.

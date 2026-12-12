@@ -9,7 +9,7 @@ The program gives exactly the results in the worked-example reference: the forec
 ## 2. The sums add up
 
 - The forecast: for every week, closing = the previous closing (or cash, for week 1) + in − out. The last closing = cash + all in − all out.
-- Every week's in and out equal the sum of the items placed in that week. Each item is in exactly one week.
+- Every week's in and out equal the sum of the items placed in that week, and the lines shown under the week are exactly those items. Each item is in exactly one week.
 - The owed total equals the sum of its buckets, and the sum of the invoices listed.
 - The to-pay total equals the sum of the lines listed under it.
 - Expected income equals the sum of the deal-by-deal lines shown under "how it is worked out".
@@ -21,7 +21,8 @@ The program gives exactly the results in the worked-example reference: the forec
 - No transaction appears twice after removing duplicates and card totals. Report how many duplicates were removed.
 - A deadline that is the same payment as a bill is counted once, as the bill.
 - A repeating charge covered by a bill or deadline on that date is not added again.
-- Each incoming payment matches one signed deal at most.
+- Each incoming payment matches one signed deal at most, and one invoice at most.
+- An invoice the bank shows as paid is not counted as money coming in, is not owed and is not late. The money is counted once, in the bank balance.
 - A paid deal is not in expected income and is not "not paid".
 - A late invoice is not counted as money coming in the forecast.
 

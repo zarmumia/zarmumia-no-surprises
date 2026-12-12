@@ -31,7 +31,8 @@ You compute the numbers yourself, by the rules written in this step's references
 ## What the owner sees on the page
 
 - At the top: the 3 things that matter most today (money first), and "promised vs received": signed deals checked against the money that came into the bank.
-- Beside them: the bank balance for the next 13 weeks, with what the forecast leaves out (overdue money, dates without an amount).
+- Beside them: the bank balance for the next 13 weeks, with what the forecast leaves out (overdue money, dates without an amount). Each week opens to show exactly which invoices, bills and charges make it up, with their source and date.
+- Invoices the bank already shows as paid are not counted again as money coming in; they are listed under "owed to me" with the payment, to mark as paid.
 - Further down: everything else by topic, then the details (who owes, what to pay, dates and renewals, inquiries, deals, team, repeating charges, stock, reviews, data quality and sources).
 - Every number carries the date of its source; old data is marked.
 - A **Save as PDF** button at the top saves the whole page, all details open, as a PDF.
